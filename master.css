@@ -1,0 +1,186 @@
+﻿:root {
+  --gradient-start: hsl(6, 100%, 80%);
+  --gradient-end: hsl(335, 100%, 65%);
+  --blue-200: hsl(243, 100%, 93%);
+  --grayish-blue: hsl(229, 7%, 55%);
+  --blue-850: hsl(228, 56%, 26%);
+  --blue-950: hsl(229, 57%, 11%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Raleway", sans-serif;
+  font-size: 14px;
+  color: var(--blue-200);
+  background: var(--blue-950) url("./images/bg-mobile.png") no-repeat center bottom / cover;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.page {
+  width: min(100%, 920px);
+}
+
+.storage-card {
+  display: grid;
+  gap: 1rem;
+}
+
+.brand-panel,
+.usage-panel {
+  background: var(--blue-850);
+}
+
+.brand-panel {
+  border-radius: 0.75rem 6rem 0.75rem 0.75rem;
+  padding: 2.5rem;
+}
+
+.logo {
+  display: block;
+}
+
+.actions {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.action-btn {
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 0.625rem;
+  background: var(--blue-950);
+  display: grid;
+  place-items: center;
+  padding: 0;
+}
+
+.usage-panel {
+  border-radius: 0.75rem;
+  padding: 2rem;
+  position: relative;
+}
+
+.usage-copy {
+  margin: 0;
+}
+
+.progress-track {
+  margin-top: 1rem;
+  width: 100%;
+  height: 20px;
+  border-radius: 999px;
+  background: hsla(229, 57%, 11%, 0.5);
+  padding: 3px;
+}
+
+.progress-fill {
+  width: 81.5%;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--gradient-start), var(--gradient-end));
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 2px;
+}
+
+.progress-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.progress-labels {
+  margin-top: 0.6rem;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+}
+
+.left-badge {
+  margin: 0;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -2.3rem;
+  background: #fff;
+  color: var(--grayish-blue);
+  border-radius: 0.625rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+  padding: 0.9rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.left-badge span {
+  color: var(--blue-950);
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.attribution {
+  color: var(--blue-200);
+  font-size: 11px;
+  text-align: center;
+  margin-top: 4rem;
+}
+
+.attribution a {
+  color: var(--gradient-start);
+}
+
+@media (min-width: 900px) {
+  body {
+    background-color: var(--blue-950);
+    background-image: url("./images/bg-desktop.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 100% auto;
+  }
+
+  .storage-card {
+    grid-template-columns: 350px 1fr;
+    align-items: end;
+    gap: 2rem;
+  }
+
+  .usage-panel {
+    padding: 2.5rem;
+  }
+
+  .left-badge {
+    left: auto;
+    transform: none;
+    right: 2.5rem;
+    bottom: auto;
+    top: -3rem;
+    border-bottom-right-radius: 0;
+  }
+
+  .left-badge::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: -1.25rem;
+    border: 12px solid transparent;
+    border-top-color: #fff;
+    border-right-color: #fff;
+  }
+
+  .attribution {
+    margin-top: 2rem;
+  }
+}

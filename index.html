@@ -1,0 +1,60 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="master.css">
+  <title>Frontend Mentor | Fylo data storage component</title>
+</head>
+
+<body>
+  <main class="page">
+    <section class="storage-card" aria-label="Fylo storage summary">
+      <article class="brand-panel">
+        <img src="./images/logo.svg" alt="Fylo" class="logo">
+
+        <div class="actions" aria-label="Storage actions">
+          <button class="action-btn" type="button" aria-label="Documents">
+            <img src="./images/icon-document.svg" alt="">
+          </button>
+          <button class="action-btn" type="button" aria-label="Folders">
+            <img src="./images/icon-folder.svg" alt="">
+          </button>
+          <button class="action-btn" type="button" aria-label="Uploads">
+            <img src="./images/icon-upload.svg" alt="">
+          </button>
+        </div>
+      </article>
+
+      <article class="usage-panel">
+        <p class="usage-copy">You’ve used <strong>815 GB</strong> of your storage</p>
+
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="815"
+          aria-label="Storage used">
+          <div class="progress-fill">
+            <span class="progress-dot" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="progress-labels" aria-hidden="true">
+          <span>0 GB</span>
+          <span>1000 GB</span>
+        </div>
+
+        <p class="left-badge"><span>185</span> GB Left</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noreferrer">Frontend Mentor</a>.
+    Coded by <a href="#">Zakaria</a>.
+  </footer>
+</body>
+
+</html>
